@@ -52,6 +52,14 @@
             >About</a></li>
           <li>
             <a 
+              href="/why-us" 
+              title="Why Us" 
+              onclick={() => { 
+                mobile = false 
+              }}
+            >Why Us</a></li>
+          <li>
+            <a 
               href="/testimonials" 
               title="Testimonials" 
               onclick={() => { 
@@ -61,11 +69,11 @@
           <li>
             <a 
               href="/getting-specified" 
-              title="Getting Specified" 
+              title="How We Help" 
               onclick={() => { 
                 mobile = false 
               }}
-            >Getting Specified</a></li>
+            >How We Help</a></li>
           <li>
             <a 
               href="/services" 

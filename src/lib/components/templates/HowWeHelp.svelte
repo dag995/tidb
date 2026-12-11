@@ -10,9 +10,9 @@
     }, {
       title: 'Keeping your product visible to interior designers and architects',
       url: '/getting-specified/keeping-your-product-visible'
-    }, {
-      title: 'Building a product range for creative specifiers',
-      url: '/getting-specified/building-a-product-range-that-can-be-specified'
+    // }, {
+    //   title: 'Building a product range for creative specifiers',
+    //   url: '/getting-specified/building-a-product-range-that-can-be-specified'
     }
   ]
 </script>

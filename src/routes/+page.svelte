@@ -1,7 +1,3 @@
-<script>
-  import { HowWeHelp } from "$lib/components/templates"
-</script>
-
 <div class="tidb-wrap">
   <div class="tidb-container">
     <div class="w-860" style="padding-top:80px;padding-right:20px;padding-bottom:80px;padding-left:20px">
@@ -69,18 +65,24 @@
           </div>
           <div class="spacer"></div>
           <p>The UK Interior Design Bureau is a team made up of interior designers and architects providing the industry insight on our sector to enable suppliers and manufacturers to succeed in this marketplace.</p>
-          <p>We provide a complete consultancy and marketing service generating high-value enquiries from creative specifiers at the crucial time when they are specifying for projects that are relevant to your product.</p>
+          <p>We provide a complete consultancy and marketing service generating high-intent enquiries from creative specifiers at the crucial time when they are specifying for projects that are relevant to your product.</p>
           <p>We do this despite the fact that this marketplace is crammed with suppliers clamouring for attention. How is it done?</p>
-          <p>We do this through a detailed and thorough approach to the following areas, all of which have the objective of generating high-value enquiries.</p>
+          <p>We do this through a detailed and thorough approach to the following areas, all of which have the objective of generating qualified leads.</p>
         </div>
       </div>
       
-      <HowWeHelp />
+
+      <div class="cta-box">
+        <h3 style="margin-bottom:10px;margin-top:0;">Is The UK Interior Design Bureau right for your business?</h3>
+        <p>Find out more about us and the type of businesses we help.</p>
+        <a href="/why-us" title="Why Us">Why Us<span>→</span></a>
+      </div>
 
     </div>
   </div>
 </div>
 
 <style>
+  .cta-box h3 { font-size:1.4em; }
   .spacer { height:40px; }
 </style>
