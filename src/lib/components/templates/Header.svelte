@@ -68,12 +68,20 @@
             >Testimonials</a></li>
           <li>
             <a 
-              href="/getting-specified" 
+              href="/how-we-help" 
               title="How We Help" 
               onclick={() => { 
                 mobile = false 
               }}
             >How We Help</a></li>
+          <li>
+            <a 
+              href="/getting-specified" 
+              title="Getting Specified" 
+              onclick={() => { 
+                mobile = false 
+              }}
+            >Getting Specified</a></li>
           <li>
             <a 
               href="/services" 
