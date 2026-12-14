@@ -191,7 +191,7 @@
 <style>
   .intro {
     padding:80px 20px 0;
-    max-width:560px;
+    max-width:860px;
     margin:0 auto;
   }
   .intro h1 {
@@ -250,11 +250,13 @@
   }
   .tabs {
     width:100%;
-    margin-top:40px;
+    max-width:860px;
+    margin-top:0px;
+    margin:0 auto;
   }
   .tabs ul.nav {
     list-style-type: none;
-    margin:0 0 10px;
+    margin:40px 0 10px;
     padding:0;
     width:100%;
     align-items: center;
@@ -280,21 +282,12 @@
   }
 
   .tab {
-    display:flex;
-    flex-basis:100%;
     width:100%;
     background:#FFF;
-    padding:0 40px;
+    padding:20px 40px;
     align-items: center;
   }
   .tab div {
-    flex-basis:70%;
-    width:70%;
-    display:block;
-  }
-  .tab div + div {
-    flex-basis:30%;
-    width:30%;
     display:block;
   }
 
