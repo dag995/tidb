@@ -25,13 +25,16 @@
       <h1 >Is The UK Interior Design Bureau right for your business?</h1>
       <p>All of our work is focussed on achieving a return on investment for our clients, which means generating sales via the creative specifier route to market. We believe in win-win dynamics, so it will be no surprise that faster, happier specifying benefits both suppliers and creative specifiers.</p>
       <p>Our co-founder, Carol Rutter, has first-hand knowledge of the products, installations and specialist services involved in domestic and commercial interiors, gained through 30 years of professional interior design practice. This industry background means that we have a step-by-step understanding of how architects and interior designers select products and specialist providers for their projects.</p>
-      <p>Our services are designed for manufacturers, suppliers, fabricators and service-providers. Find out how we help these businesses (link to how we help)</p>
+      <p>Our services are designed for manufacturers, suppliers, fabricators and service-providers.</p>
+      <p>
+        <a href="/getting-specified" title="How we Help">Find out how we help these businesses</a>
+      </p>
     </div>
 
     <div class="cta-box">
       <h3 style="margin-bottom:10px;margin-top:0;">Get in Touch</h3>
       <p>If you'd like to talk, we are happy to chat with you about your business and the creative specifier market until the cows come home, so get in touch to find out more about the sector. </p>
-      <a href="/contact" title="Why Us">Contact<span>→</span></a>
+      <a href="/contact" title="Contact Us">Contact<span>→</span></a>
     </div>
 
   </div>
