@@ -1,5 +1,13 @@
 <script>
   import { HowWeHelp } from "$lib/components/templates"
+
+  let tabSet = $state('ii')
+  const tabs = [
+    { id: 'ii', title: 'Industry Intelligence' },
+    { id: 'ai', title: 'Actionable Insights' },
+    { id: 'ds', title: 'Digital Strategy' },
+    { id: 'dm', title: 'Digital Marketing' },
+  ]
 </script>
 
 <svelte:head>
@@ -36,77 +44,125 @@
       <p>Our core focus is the creative specifier audience comprising interior designers, architects and other professional specifiers.  We also encompass related market audiences that you may wish to target such as property developers and hoteliers. We do not work with the consumer/retail market but purely specification or related business to business audiences.</p>
       <p>The UK Interior Design Bureau's services fall into four core categories.</p>
     </div>
-
-    <div style="max-width:860px;padding:20px;margin:0 auto;">
-      <h2>Industry Intelligence</h2>
-      <p>Insider knowledge of how architects and interior designers source, evaluate and select products.</p>
-      <p>We provide detailed intelligence on:</p>
-      <ul class="icons">
-        <li>The product attributes that matter most to creative specifiers, so your communications focus on what drives specification decisions</li>
-        <li>The services creative specifiers need from a manufacturer, so you can remove every barrier to being specified</li>
-        <li>The specification lifecycle and its influencers, so you can protect your specification against value-engineering</li>
+    
+    <div class="tabs">
+      <ul class="nav">
+        {#each tabs as tab}
+          <li class={tab.id === tabSet ? 'active' : ''}>
+            <a 
+              href="/" 
+              onclick={e => { 
+                e.preventDefault()
+                tabSet = tab.id
+              }}>{tab.title}</a>
+          </li>
+        {/each}
       </ul>
+
+      {#if tabSet === 'ii' }
+        <div class="tab">
+
+          <div>
+            <h2>Industry Intelligence</h2>
+            <p>Insider knowledge of how architects and interior designers source, evaluate and select products.</p>
+            <p>We provide detailed intelligence on:</p>
+            <ul class="icons">
+              <li>The product attributes that matter most to creative specifiers, so your communications focus on what drives specification decisions</li>
+              <li>The services creative specifiers need from a manufacturer, so you can remove every barrier to being specified</li>
+              <li>The specification lifecycle and its influencers, so you can protect your specification against value-engineering</li>
+            </ul>
+          </div>
+
+          <div>
+            <blockquote>
+              <img src="/images/silentgliss-logo.svg" alt="Silent Gliss, UK & International" title="Silent Gliss, UK & International" style="width:200px;" />
+              <p>Carol provided us with clear insights into the world of creative specifiers and their roles and responsibilities within a design project. We learnt ... how to protect our product specifications against other 'influencers' in the contract chain.</p>
+              <cite>Jeff Alexander, Training and Technical Support Manager<br /><em>Silent Gliss, UK & International</em></cite>
+            </blockquote>
+          </div>
+
+        </div>
+
+      {:else if tabSet === 'ai'}
+
+        <div class="tab">
+          
+          <div>
+            <h2>Actionable Insights</h2>
+            <p>Practical guidance on how to reach and engage creative specifiers</p>
+            <ul class="icons">
+              <li>A roadmap built around your product, positioning and budget</li>
+              <li>Clear direction on where to focus your resources for growth and return on investment</li>
+              <li>A scalable alternative to costly sales activities that have limited reach</li>
+            </ul>
+          </div>
+          
+          <div>
+            <blockquote>
+              <img src="/images/dulux.svg" alt="Dulux" title="Dulux" style="width:120px;" />
+              <p>The actionable insights provided by TIDB illuminated to our marketing team all of the product USPs that are crucial to the creative specifier, not just the aesthetic. As a result we have been enabled in proving our worth to creative specifiers and demonstrate through our product presentation, language and service that we are serious about serving this customer genre.</p>
+              <cite>Vicki Fleming, Global Marketing Manager<br /><em>Dulux, Akzo Nobel, Slough, UK</em></cite>
+            </blockquote>
+          </div>
+
+        </div>
+
+      {:else if tabSet === 'ds'}
+
+        <div class="tab">
+          
+          <div>
+            <h2>Digital Strategy</h2>
+            <p>A clear plan for your channels, priorities and measures of success</p>
+            <ul class="icons">
+              <li>An assessment of your current digital position</li>
+              <li>Direction on which channels deserve your effort, including the role of social media</li>
+              <li>Measurable objectives, with a sequence for achieving them</li>
+            </ul>
+          </div>
+
+          <div>
+            <blockquote>
+              <img src="/images/seven_meadows_ltd_logo.jpg" alt="Seven Meadows Interior Brands" title="Seven Meadows Interior Brands" style="width:120px;" />
+              <p>I've sought similar guidance in the past but often found the advice to be too vague or generic to be actionable. The insights provided by TIDB were detailed and specific, allowing us to make informed decisions about our strategy moving forward.</p>      
+              <cite>Yara Gremoli, Founder<br /><em>Forma 54</em></cite>
+            </blockquote>
+          </div>
+
+        </div>
+
+      {:else if tabSet === 'dm'}
+
+        <div class="tab">
+          
+          <div>
+            <h2>Digital Marketing</h2>
+            <p>Building an online resource connecting creative specifiers with your products</p>
+            <p>Creating for you:</p>
+            <ul class="icons">
+              <li>Product and service visibility to creative specifiers at the point of searching and specifying</li>
+              <li>A scalable infrastructure generating high-intent leads</li>
+              <li>A sustainable and cost-effective source of new business without reliance on paid advertising or outbound sales</li>
+            </ul>
+          </div>
+
+          <div>
+            <blockquote>
+              <img src="/images/jdl_logo.png" alt="John Desmond Limited" title="John Desmond Limited" style="width:200px;" />
+              <p>Working with Carol and Dan at TIDB over five years, we've gone from a standing start - selling China-manufactured product with no UK presence - to a fast-growing business. Their advice and strategy have educated the architect, specifier and client base, raised global awareness of our product, and tripled sales year on year.</p>
+              <cite>Ian Desmond, Managing Director<br /><em>Double Stone Steel Europe Ltd</em></cite>
+            </blockquote>
+          </div>
+
+        </div>
+
+      {/if}
+
     </div>
-
-    <blockquote>
-      <img src="/images/silentgliss-logo.svg" alt="Silent Gliss, UK & International" title="Silent Gliss, UK & International" style="width:200px;" />
-      <p>Carol provided us with clear insights into the world of creative specifiers and their roles and responsibilities within a design project. We learnt ... how to protect our product specifications against other 'influencers' in the contract chain.</p>
-      <cite>Jeff Alexander, Training and Technical Support Manager<br /><em>Silent Gliss, UK & International</em></cite>
-    </blockquote>
-
-    <div style="max-width:860px;padding:20px;margin:0 auto;">
-      <h2>Actionable Insights</h2>
-      <p>Practical guidance on how to reach and engage creative specifiers</p>
-      <ul class="icons">
-        <li>A roadmap built around your product, positioning and budget</li>
-        <li>Clear direction on where to focus your resources for growth and return on investment</li>
-        <li>A scalable alternative to costly sales activities that have limited reach</li>
-      </ul>
-    </div>
-
-
-    <blockquote>
-      <img src="/images/dulux.svg" alt="Dulux" title="Dulux" style="width:120px;" />
-      <p>The actionable insights provided by TIDB illuminated to our marketing team all of the product USPs that are crucial to the creative specifier, not just the aesthetic. As a result we have been enabled in proving our worth to creative specifiers and demonstrate through our product presentation, language and service that we are serious about serving this customer genre.</p>
-      <cite>Vicki Fleming, Global Marketing Manager<br /><em>Dulux, Akzo Nobel, Slough, UK</em></cite>
-    </blockquote>
-
-
-    <div style="max-width:860px;padding:20px;margin:0 auto;">
-      <h2>Digital Strategy</h2>
-      <p>A clear plan for your channels, priorities and measures of success</p>
-      <ul class="icons">
-        <li>An assessment of your current digital position</li>
-        <li>Direction on which channels deserve your effort, including the role of social media</li>
-        <li>Measurable objectives, with a sequence for achieving them</li>
-      </ul>
-    </div>
-
-    <blockquote>
-      <img src="/images/seven_meadows_ltd_logo.jpg" alt="Seven Meadows Interior Brands" title="Seven Meadows Interior Brands" style="width:120px;" />
-      <p>I've sought similar guidance in the past but often found the advice to be too vague or generic to be actionable. The insights provided by TIDB were detailed and specific, allowing us to make informed decisions about our strategy moving forward.</p>      
-      <cite>Yara Gremoli, Founder<br /><em>Forma 54</em></cite>
-    </blockquote>
-
-    <div style="max-width:860px;padding:20px;margin:0 auto;">
-      <h2>Digital Marketing</h2>
-      <p>Building an online resource connecting creative specifiers with your products</p>
-      <p>Creating for you:</p>
-      <ul class="icons">
-        <li>Product and service visibility to creative specifiers at the point of searching and specifying</li>
-        <li>A scalable infrastructure generating high-intent leads</li>
-        <li>A sustainable and cost-effective source of new business without reliance on paid advertising or outbound sales</li>
-      </ul>
-    </div>
-
-    <blockquote>
-      <img src="/images/jdl_logo.png" alt="John Desmond Limited" title="John Desmond Limited" style="width:200px;" />
-      <p>Working with Carol and Dan at TIDB over five years, we've gone from a standing start - selling China-manufactured product with no UK presence - to a fast-growing business. Their advice and strategy have educated the architect, specifier and client base, raised global awareness of our product, and tripled sales year on year.</p>
-      <cite>Ian Desmond, Managing Director<br /><em>Double Stone Steel Europe Ltd</em></cite>
-    </blockquote>
 
   </div>
 </div>
+
 <style>
   .intro {
     padding:80px 20px 0;
@@ -157,5 +213,54 @@
 
   blockquote cite {
     font-style: normal;
+  }
+  .tabs {
+    width:100%;
+  }
+  .tabs ul.nav {
+    list-style-type: none;
+    margin:0;
+    padding:0;
+    width:100%;
+    align-items: center;
+    justify-content: center;
+    display:flex;
+    gap:10px;
+  }
+  .tabs ul.nav li {
+    border-bottom:solid 1px #133C63;
+    margin-bottom:10px;
+  }
+  .tabs ul.nav li a {
+    padding:10px 20px;
+    display:block;
+  }
+  .tabs ul.nav li.active {
+    background:#133C63;
+    border-radius:6px;
+  }
+  .tabs ul.nav li.active,
+  .tabs ul.nav li.active a {
+    color:#FFF;
+  }
+
+  .tab {
+    display:flex;
+    flex-basis:100%;
+    width:100%;
+    background:#FFF;
+    padding:0 40px;
+    align-items: center;
+  }
+  .tab div {
+    flex-basis:50%;
+    width:50%;
+    display:block;
+  }
+
+  @media (max-width: 600px) {
+    .tab { 
+      flex-wrap: wrap;
+    }
   }
 </style>
