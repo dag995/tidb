@@ -64,12 +64,12 @@
               <li>The specification lifecycle and its influencers, so you can protect your specification against value-engineering</li>
             </ul>
 
-            <h3>Especially useful if you are:</h3>
-            <ul class="icons">
-              <li>a large corporate or medium-sized business with an in-house marketing team but lacking specialist knowledge of the creative specifier market</li>
-              <li>a business dependent on being specified by interior designers and architects but losing specification sales</li>
-              <li>an embassy or trade body needing to help your members get specified by interior designers and architects</li>
-            </ul>
+            <h3 class="cta-points-title">It's time to call us if:</h3>
+            <div class="cta-points">
+              <p>your current marketing isn't bringing in the results you need</p>
+              <p>you are getting specified only to be value-engineered out of the specification later</p>
+              <p>you are a trade body unsure how to boost members' specification sales</p>
+            </div>
             <p>To book a call, email Carol at <a href="mailto:carol@tidb.co.uk" title="carol@tidb.co.uk">carol@tidb.co.uk</a></p>
           </div>
 
@@ -96,12 +96,12 @@
               <li>A scalable alternative to costly sales activities that have limited reach</li>
             </ul>
 
-            <h3>Especially useful if you are:</h3>
-            <ul class="icons">
-              <li>a start-up just entering the creative specifier market </li>
-              <li>a business with a retail background needing a stronger foothold in the creative specifier market</li>
-              <li>an owner-managed business doing all of your own marketing</li>
-            </ul>
+            <h3 class="cta-points-title">It's time to call us if:</h3>
+            <div class="cta-points">
+              <p>you are struggling to get attention from creative specifiers</p>
+              <p>you're crossing from retail into specification sales and your usual marketing doesn't work here</p>
+              <p>you run the business and can't stretch to an agency but need expert guidance</p>
+            </div>
             <p>To book a call, email Carol at <a href="mailto:carol@tidb.co.uk" title="carol@tidb.co.uk">carol@tidb.co.uk</a></p>
 
           </div>
@@ -129,19 +129,19 @@
               <li>Measurable objectives, with a sequence for achieving them</li>
             </ul>
 
-            <h3>Especially useful if you are:</h3>
-            <ul class="icons">
-              <li>a business with an established route to market through interior designers and architects, needing to scale it up</li>
-              <li>a service provider selling direct, wanting a second route to your market through interior designers and architects</li>
-              <li>a business with a retail or distributor model, needing to establish direct sales to the creative specifier marke</li>
-            </ul>
+            <h3 class="cta-points-title">It's time to call us if:</h3>
+            <div class="cta-points">
+              <p>you are having difficulty scaling up the business you already get from creative specifiers</p>
+              <p>you rely on distributors and need a second channel to spread the risk</p>
+              <p>you sell direct, but creative specifiers influence your market and you're not reaching them</p>
+            </div>
             <p>To book a call, email Carol at <a href="mailto:carol@tidb.co.uk" title="carol@tidb.co.uk">carol@tidb.co.uk</a></p>
 
           </div>
 
           <div>
             <blockquote>
-              <img src="/images/seven_meadows_ltd_logo.jpg" alt="Seven Meadows Interior Brands" title="Seven Meadows Interior Brands" style="width:80px;" />
+              <img src="/images/seven_meadows_ltd_logo.jpg" alt="Seven Meadows Interior Brands" title="Seven Meadows Interior Brands" style="width:120px;" />
               <p>I've sought similar guidance in the past but often found the advice to be too vague or generic to be actionable. The insights provided by TIDB were detailed and specific, allowing us to make informed decisions about our strategy moving forward.</p>      
               <cite>Yara Gremoli, Founder<br /><em>Forma 54</em></cite>
             </blockquote>
@@ -162,18 +162,20 @@
               <li>A scalable infrastructure generating high-intent leads</li>
               <li>A sustainable and cost-effective source of new business without reliance on paid advertising or outbound sales</li>
             </ul>
-            <h3>Especially useful if you are:</h3>
-            <ul class="icons">
-              <li>a manufacturer or fabricator diversifying into your own product range</li>
-              <li>a business relying on outbound sales for 80% or more of its revenue, needing to balance this with inbound enquiries</li>
-            </ul>
+            
+            <h3 class="cta-points-title">It's time to call us if:</h3>
+            <div class="cta-points">
+              <p>you've launched your own product range but creative specifiers aren't engaging</p>
+              <p>your salespeople can't reach enough creative specifiers to hit your targets</p>
+              <p>you rely on outbound sales for 80% or more of your revenue and need to reduce customer acquisition costs</p>
+            </div>
             <p>To book a call, email Carol at <a href="mailto:carol@tidb.co.uk" title="carol@tidb.co.uk">carol@tidb.co.uk</a></p>
 
           </div>
 
           <div>
             <blockquote>
-              <img src="/images/jdl_logo.png" alt="John Desmond Limited" title="John Desmond Limited" style="width:120px;" />
+              <img src="/images/jdl_logo.png" alt="John Desmond Limited" title="John Desmond Limited" style="width:200px;" />
               <p>Working with Carol and Dan at TIDB over five years, we've gone from a standing start - selling China-manufactured product with no UK presence - to a fast-growing business. Their advice and strategy have educated the architect, specifier and client base, raised global awareness of our product, and tripled sales year on year.</p>
               <cite>Ian Desmond, Managing Director<br /><em>Double Stone Steel Europe Ltd</em></cite>
             </blockquote>
@@ -210,7 +212,7 @@
   }
   blockquote {
     position: relative;
-    padding:60px 40px;
+    padding:100px 60px;
     margin:20px auto;
     border:0;
     max-width:860px;
@@ -223,30 +225,24 @@
     display:block;
     position: relative;
     position: absolute;
-    width:26px;
-    height:26px;
+    width:46px;
+    height:46px;
   }
 
   blockquote:before {
     content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 290" fill="%23122E49"><path d="M22.12 145v97.65h97.65V145H70.95c0-26.92 21.9-48.82 48.82-48.82V47.35c-53.93 0-97.65 43.72-97.65 97.65zm245.76-48.82V47.35c-53.93 0-97.65 43.72-97.65 97.65v97.65h97.65V145h-48.82c-.01-26.92 21.89-48.82 48.82-48.82z"></path></svg>');
-    top:10px;
-    left:10px;
+    top:40px;
+    left:40px;
   }
 
   blockquote:after {	
     content:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 290" fill="%23122E49"><path d="M267.88 145V47.35h-97.65V145h48.82c0 26.92-21.9 48.82-48.82 48.82v48.82c53.93.01 97.65-43.71 97.65-97.64zM22.12 193.82v48.82c53.93 0 97.65-43.72 97.65-97.65V47.35H22.12V145h48.82c.01 26.92-21.89 48.82-48.82 48.82z"></path></svg>');
-    bottom:10px;
-    right:10px;
+    bottom:40px;
+    right:40px;
   }
 
-  blockquote p {
-    font-size:0.8em;
-    color:#666;
-  }
   blockquote cite {
     font-style: normal;
-    font-size:0.8em;
-    color:#666;
   }
   .tabs {
     width:100%;
@@ -289,6 +285,24 @@
   }
   .tab div {
     display:block;
+  }
+
+  .tab .cta-points-title {
+    border-top:solid 1px #DDD;
+    padding-top:20px;
+  }
+  .tab div.cta-points {
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+  }
+  .tab div.cta-points p {
+    width:33.333%;
+    flex-basis: 33.333%;
+    border:solid 1px #133C63;
+    padding:20px;
+    border-radius:6px;
+    margin:0;
   }
 
   .icons {
