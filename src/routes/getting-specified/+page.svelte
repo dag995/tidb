@@ -34,7 +34,6 @@
       <h2>How we help - services offered</h2>
       <p>We offer services ranging from advisory and consultancy through to full digital media marketing provision.  During consultation with us on your in-house resources, budget and priorities we will work out between us which services are the right fit for your business.</p>
       <p>Our core focus is the creative specifier audience comprising interior designers, architects and other professional specifiers.</p>
-      <p>We also encompass related market audiences that you may wish to target such as property developers and hoteliers. We do not work with the consumer/retail market but purely specification or related business to business audiences.</p>
       <p>The UK Interior Design Bureau's services fall into four core categories.</p>
     </div>
     
