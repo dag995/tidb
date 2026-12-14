@@ -35,11 +35,7 @@
       <img src="/images/dulux.svg" alt="Dulux" title="Dulux" style="width:120px;" />
       <p>We had been uncomfortably aware that the Dulux brand being predominantly retail can create a barrier to being considered by interior designers, architects and their clients for specification.</p>
       <p>The industry insight provided by TIDB illuminated to our marketing team all of the product USPs that are crucial to the creative specifier, not just the aesthetic. As a result we have been enabled in proving our worth to creative specifiers and demonstrate through our product presentation, language and service that we are serious about serving this customer genre. Through these actions we have significantly improved our online position, engagement and sales figures with the interior designer and architect market</p>
-      <cite>
-        Vicki Fleming, Global Marketing Manager
-        <br />
-        <em>Dulux, Akzo Nobel, Slough, UK</em>
-      </cite>
+      <cite>Vicki Fleming, Global Marketing Manager<br /><em>Dulux, Akzo Nobel, Slough, UK</em></cite>
     </blockquote>
 
     <blockquote>

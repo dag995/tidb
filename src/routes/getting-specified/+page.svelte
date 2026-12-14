@@ -23,21 +23,21 @@
 
     <div class="intro">
       <h1 >The UK Interior Design Bureau</h1>
-      <h2>How We Help</h2>
+      <!-- <h2>How We Help</h2> -->
       <p>Having your product specified whereby it is included in the research stage, selected, presented to the designer's client, approved and the product data recorded in the specification document is the goal for many suppliers and manufacturers. You want this to happen as many times as possible.</p>
       <p>You are probably already aware that achieving this is not a simple task. The product, or service, needs to be found, and the related essential data needs to be easy to assimilate and to communicate to the designer's client before the specification stage is reached.</p>
       <p>There is no single action that can be taken to ensure being selected but a series of elements that need to be in place as a basis for getting specified. </p>
       <p>Here is how those elements come together in these four core areas.</p>
     </div>
 
-    <div class="w-860" style="max-width:660px;padding:20px;margin-top:40px;">
+    <div class="w-860" style="max-width:860px;padding:20px;margin-top:40px;">
       <h2>How we help - services offered</h2>
       <p>We offer services ranging from advisory and consultancy through to full digital media marketing provision.  During consultation with us on your in-house resources, budget and priorities you can select which services are going to be the best fit. </p>
       <p>Our core focus is the creative specifier audience comprising interior designers, architects and other professional specifiers.  We also encompass related market audiences that you may wish to target such as property developers and hoteliers. We do not work with the consumer/retail market but purely specification or related business to business audiences.</p>
       <p>The UK Interior Design Bureau's services fall into four core categories.</p>
     </div>
 
-    <div style="max-width:660px;padding:20px;margin:0 auto;">
+    <div style="max-width:860px;padding:20px;margin:0 auto;">
       <h2>Industry Intelligence</h2>
       <p>Insider knowledge of how architects and interior designers source, evaluate and select products.</p>
       <p>We provide detailed intelligence on:</p>
@@ -54,7 +54,7 @@
       <cite>Jeff Alexander, Training and Technical Support Manager<br /><em>Silent Gliss, UK & International</em></cite>
     </blockquote>
 
-    <div style="max-width:660px;padding:20px;margin:0 auto;">
+    <div style="max-width:860px;padding:20px;margin:0 auto;">
       <h2>Actionable Insights</h2>
       <p>Practical guidance on how to reach and engage creative specifiers</p>
       <ul class="icons">
@@ -72,7 +72,7 @@
     </blockquote>
 
 
-    <div style="max-width:660px;padding:20px;margin:0 auto;">
+    <div style="max-width:860px;padding:20px;margin:0 auto;">
       <h2>Digital Strategy</h2>
       <p>A clear plan for your channels, priorities and measures of success</p>
       <ul class="icons">
@@ -88,7 +88,7 @@
       <cite>Yara Gremoli, Founder<br /><em>Forma 54</em></cite>
     </blockquote>
 
-    <div style="max-width:660px;padding:20px;margin:0 auto;">
+    <div style="max-width:860px;padding:20px;margin:0 auto;">
       <h2>Digital Marketing</h2>
       <p>Building an online resource connecting creative specifiers with your products</p>
       <p>Creating for you:</p>
@@ -123,5 +123,39 @@
     font-size:1.8em;
     margin:0;
     text-align: center;
+  }
+  blockquote {
+    position: relative;
+    padding:100px 60px;
+    margin:20px auto;
+    border:0;
+    max-width:860px;
+    width:100%;
+    background:#FFF;
+  }
+
+  blockquote:before,
+  blockquote:after {
+    display:block;
+    position: relative;
+    position: absolute;
+    width:46px;
+    height:46px;
+  }
+
+  blockquote:before {
+    content: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 290" fill="%23122E49"><path d="M22.12 145v97.65h97.65V145H70.95c0-26.92 21.9-48.82 48.82-48.82V47.35c-53.93 0-97.65 43.72-97.65 97.65zm245.76-48.82V47.35c-53.93 0-97.65 43.72-97.65 97.65v97.65h97.65V145h-48.82c-.01-26.92 21.89-48.82 48.82-48.82z"></path></svg>');
+    top:40px;
+    left:40px;
+  }
+
+  blockquote:after {	
+    content:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 290" fill="%23122E49"><path d="M267.88 145V47.35h-97.65V145h48.82c0 26.92-21.9 48.82-48.82 48.82v48.82c53.93.01 97.65-43.71 97.65-97.64zM22.12 193.82v48.82c53.93 0 97.65-43.72 97.65-97.65V47.35H22.12V145h48.82c.01 26.92-21.89 48.82-48.82 48.82z"></path></svg>');
+    bottom:40px;
+    right:40px;
+  }
+
+  blockquote cite {
+    font-style: normal;
   }
 </style>
