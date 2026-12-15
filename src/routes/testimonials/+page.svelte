@@ -18,7 +18,7 @@
     </blockquote>
 
     <blockquote>
-      <img src="/images/jdl_logo.png" alt="John Desmond Limited" title="John Desmond Limited" style="width:200px;" />
+      <img src="/images/dssel_logo.svg" alt="Double Stone Steel Europe Ltd" title="Double Stone Steel Europe Ltd" style="width:200px;" />
       <p>Working with Carol and Dan at TIDB over five years, we've gone from a standing start - selling China-manufactured product with no UK presence - to a fast-growing business. Their advice and strategy have educated the architect, specifier and client base, raised global awareness of PVD, and tripled sales year on year.</p>
       <p>I wouldn't be overstating it to say TIDB understand better than anyone how to get a specialist product like PVD in front of the right architectural and interior design audience. No other consultancy would understand our product well enough to make fast impact, let alone know the quickest route to the architectural specifier. We're hugely impressed with their efficacy and ROI.</p>
       <cite>Ian Desmond, Managing Director<br /><em>Double Stone Steel Europe Ltd</em></cite>

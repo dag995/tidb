@@ -65,7 +65,7 @@
     </div>
 
     <blockquote>
-      <img src="/images/jdl_logo.png" alt="John Desmond Limited" title="John Desmond Limited" style="width:200px;" />
+      <img src="/images/dssel_logo.svg" alt="Double Stone Steel Europe Ltd" title="Double Stone Steel Europe Ltd" style="width:200px;" />
       <p>Working with Carol and Dan at TIDB over five years, we've gone from a standing start - selling China-manufactured product with no UK presence - to a fast-growing business. Their advice and strategy have educated the architect, specifier and client base, raised global awareness of our product, and tripled sales year on year.</p>
       <cite>Ian Desmond, Managing Director<br /><em>Double Stone Steel Europe Ltd</em></cite>
     </blockquote>
